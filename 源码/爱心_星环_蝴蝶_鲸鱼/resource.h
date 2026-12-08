@@ -1,0 +1,3 @@
+#define IDD_GREETING 101
+#define IDC_RECIPIENT 1001
+#define IDC_MESSAGE 1002

@@ -1,0 +1,17 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+
+IDD_GREETING DIALOGEX 0, 0, 256, 133
+STYLE DS_SHELLFONT | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "修改贺卡"
+FONT 9, "Microsoft YaHei UI"
+BEGIN
+    LTEXT "收件人", -1, 12, 12, 225, 12
+    EDITTEXT IDC_RECIPIENT, 12, 26, 232, 15, ES_AUTOHSCROLL
+    LTEXT "祝福语", -1, 12, 48, 225, 12
+    EDITTEXT IDC_MESSAGE, 12, 62, 232, 15, ES_AUTOHSCROLL
+    LTEXT "保存后，下次打开会显示新的祝福。", -1, 12, 85, 232, 12
+    DEFPUSHBUTTON "保存祝福", IDOK, 122, 106, 58, 17
+    PUSHBUTTON "取消", IDCANCEL, 186, 106, 58, 17
+END

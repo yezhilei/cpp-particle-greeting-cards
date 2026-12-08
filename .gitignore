@@ -1,0 +1,9 @@
+build/
+.vs/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.res
+greeting.txt
+*-note.txt

@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "编译并运行：心动来信",
+      "type": "process",
+      "command": "${env:ComSpec}",
+      "args": ["/d", "/c", "build.cmd", "heart", "run"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "编译并运行：星环来信",
+      "type": "process",
+      "command": "${env:ComSpec}",
+      "args": ["/d", "/c", "build.cmd", "orbit", "run"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "编译并运行：蝶落微光",
+      "type": "process",
+      "command": "${env:ComSpec}",
+      "args": ["/d", "/c", "build.cmd", "butterfly", "run"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "编译并运行：星海鲸歌",
+      "type": "process",
+      "command": "${env:ComSpec}",
+      "args": ["/d", "/c", "build.cmd", "whale", "run"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}
